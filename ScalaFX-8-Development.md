@@ -5,14 +5,14 @@ Code ScalaFX 8 is being developed on branch [SFX-8](https://github.com/scalafx/s
 
 ## Status
 
-As of 2014-02-10:
+As of 2014-06-07:
 
  * All tests are passing.
  * Most of the demos work (e.g. `scalafx.HelloScalaFX`). 
    Only two demos are known to fail: `scalafx.ColorfulCircles` and `scalafx.SimpleColorfulCircles` (Issue #69). 
    Please report if you fond some others. It is not clear yet if it is ScalaFX or JavaFX bug.
  * Implemented wrappers for the new 3D functionality + demos (see below) 
- * [ScalaFX 8 Milestone 3 was published in Maven Central](http://search.maven.org/#artifactdetails%7Corg.scalafx%7Cscalafx_2.10%7C8.0.0-M3%7Cjar). 
+ * [ScalaFX 8 releases are in Maven Central](http://search.maven.org/#search|ga|1|scalafx) look for v.8.+. 
  * Snapshot builds are published on Sonatype.
 
 ## Requirements
@@ -77,7 +77,7 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
 
 
   * javafx.collections
-    * [] ModifiableObservableListBase
+    * ModifiableObservableListBase
   * javafx.collections.transformation
     * FilteredList
     * SortedList
@@ -88,7 +88,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * CssMetaData
     * FontCssMetaData
     * ParsedValue
-    * PseudoClass
     * SimpleStyleableBooleanProperty
     * SimpleStyleableDoubleProperty
     * SimpleStyleableFloatProperty
@@ -141,7 +140,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * PopupControl.CSSBridge
     * ResizeFeaturesBase
     * ScrollToEvent
-    * SkinBase
     * SortEvent
     * TableFocusModel
     * TablePositionBase
@@ -158,10 +156,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TreeTableView.ResizeFeatures
     * TreeTableView.TreeTableViewFocusModel
     * TreeTableView.TreeTableViewSelectionModel
-  * javafx.control.input
-    * GestureEvent
-  * javafx.scene.media
-    * SubtitleTrack
   * javafx.scene.shape
     * ObservableFaceArray
   * javafx.web
