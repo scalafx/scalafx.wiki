@@ -141,6 +141,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TreeTableView.TreeTableViewSelectionModel
   * javafx.scene.shape
     * ObservableFaceArray
-  * javafx.web
+  * javafx.scene.web
     * WebErrorEvent
   * javafx.beans.NamedArg annotation?
