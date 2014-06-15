@@ -110,23 +110,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * SwingNode
   * javafx.event
     * WeakEventHandler
-  * javafx.print
-    * Collation
-    * JobSettings
-    * PageLayout
-    * PageOrientation
-    * PageRange
-    * Paper
-    * PaperSource
-    * PrintColor
-    * Printer
-    * Printer.MarginType
-    * PrinterAttributes
-    * PrinterJob
-    * PrinterJob.JobStatus
-    * PrintQuality
-    * PrintResolution
-    * PrintSides
   * javafx.scene.control.cell
     * CheckBoxTreeTableCell
     * ChoiceBoxTreeTableCell.
