@@ -108,7 +108,7 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * StyleOrigin
   * javafx.embed.swing
     * SwingNode
-  * javafx.event
+  * [javafx.event](http://docs.oracle.com/javase/8/javafx/api/javafx/event/package-frame.html)
     * WeakEventHandler
   * javafx.scene.control.cell
     * CheckBoxTreeTableCell
@@ -139,8 +139,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TreeTableView.ResizeFeatures
     * TreeTableView.TreeTableViewFocusModel
     * TreeTableView.TreeTableViewSelectionModel
-  * javafx.scene.shape
+  * [javafx.scene.shape](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/shape/package-frame.html)
     * ObservableFaceArray
-  * javafx.scene.web
-    * WebErrorEvent
   * javafx.beans.NamedArg annotation?
