@@ -76,15 +76,15 @@ Some wrappers still need to be created. Help with adding those wrappers is neede
 Below is a list of missing ones, it may be incomplete. Please add to the list if you see something missing.
 
 
-  * javafx.collections
+  * [javafx.collections](http://docs.oracle.com/javase/8/javafx/api/javafx/collections/package-summary.html)
     * ModifiableObservableListBase
-  * javafx.collections.transformation
+  * [javafx.collections.transformation](http://docs.oracle.com/javase/8/javafx/api/javafx/collections/transformation/package-summary.html)
     * FilteredList
     * SortedList
     * TransformationList
-  * javafx.concurrent
+  * [javafx.concurrent](http://docs.oracle.com/javase/8/javafx/api/javafx/concurrent/package-summary.html)
     * ScheduledService
-  * Javafx.css
+  * [Javafx.css](http://docs.oracle.com/javase/8/javafx/api/javafx/css/package-frame.html)
     * CssMetaData
     * FontCssMetaData
     * ParsedValue
@@ -106,18 +106,16 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * StyleableStringProperty
     * StyleConverter
     * StyleOrigin
-  * javafx.embed.swing
-    * SwingNode
   * [javafx.event](http://docs.oracle.com/javase/8/javafx/api/javafx/event/package-frame.html)
     * WeakEventHandler
-  * javafx.scene.control.cell
+  * [javafx.scene.control.cell](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/cell/package-frame.html)
     * CheckBoxTreeTableCell
     * ChoiceBoxTreeTableCell.
     * ComboBoxTreeTableCell
     * ProgressBarTreeTableCell
     * TextFieldTreeTableCell
     * TreeItemPropertyValueFactory
-  * javafx.scene.control
+  * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-frame.html)
     * DateCell
     * DatePicker
     * PopupControl.CSSBridge
