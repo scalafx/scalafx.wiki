@@ -84,7 +84,7 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TransformationList
   * [javafx.concurrent](http://docs.oracle.com/javase/8/javafx/api/javafx/concurrent/package-summary.html)
     * ScheduledService
-  * [Javafx.css](http://docs.oracle.com/javase/8/javafx/api/javafx/css/package-frame.html)
+  * [javafx.css](http://docs.oracle.com/javase/8/javafx/api/javafx/css/package-frame.html)
     * CssMetaData
     * FontCssMetaData
     * ParsedValue
@@ -95,7 +95,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * SimpleStyleableLongProperty
     * SimpleStyleableObjectProperty
     * SimpleStyleableStringProperty
-    * Styleable
     * StyleableBooleanProperty
     * StyleableDoubleProperty
     * StyleableFloatProperty
@@ -104,8 +103,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * StyleableObjectProperty
     * StyleableProperty
     * StyleableStringProperty
-    * StyleConverter
-    * StyleOrigin
   * [javafx.event](http://docs.oracle.com/javase/8/javafx/api/javafx/event/package-frame.html)
     * WeakEventHandler
   * [javafx.scene.control.cell](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/cell/package-frame.html)
