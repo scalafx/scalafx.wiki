@@ -103,8 +103,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * StyleableObjectProperty
     * StyleableProperty
     * StyleableStringProperty
-  * [javafx.event](http://docs.oracle.com/javase/8/javafx/api/javafx/event/package-frame.html)
-    * WeakEventHandler
   * [javafx.scene.control.cell](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/cell/package-frame.html)
     * CheckBoxTreeTableCell
     * ChoiceBoxTreeTableCell.
