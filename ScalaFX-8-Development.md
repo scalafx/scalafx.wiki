@@ -111,8 +111,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TextFieldTreeTableCell
     * TreeItemPropertyValueFactory
   * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-frame.html)
-    * DateCell
-    * DatePicker
     * PopupControl.CSSBridge
     * ResizeFeaturesBase
     * ScrollToEvent
