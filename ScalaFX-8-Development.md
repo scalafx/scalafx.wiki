@@ -113,8 +113,6 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
   * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-frame.html)
     * PopupControl.CSSBridge
     * SortEvent
-    * TablePositionBase
-    * TableSelectionModel
     * TreeSortMode
     * TreeTableCell
     * TreeTableColumn.CellDataFeatures
