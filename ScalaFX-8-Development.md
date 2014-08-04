@@ -112,14 +112,11 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TreeItemPropertyValueFactory
   * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-frame.html)
     * PopupControl.CSSBridge
-    * SortEvent
     * TreeSortMode
-    * TreeTableCell
     * TreeTableColumn.CellDataFeatures
     * TreeTableColumn.CellEditEvent
     * TreeTableColumn
     * TreeTablePosition
-    * TreeTableRow
     * TreeTableView
     * TreeTableView.EditEvent
     * TreeTableView.ResizeFeatures
