@@ -84,7 +84,7 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * TransformationList
   * [javafx.concurrent](http://docs.oracle.com/javase/8/javafx/api/javafx/concurrent/package-summary.html)
     * ScheduledService
-  * [javafx.css](http://docs.oracle.com/javase/8/javafx/api/javafx/css/package-frame.html)
+  * [javafx.css](http://docs.oracle.com/javase/8/javafx/api/javafx/css/package-summary.html)
     * CssMetaData
     * FontCssMetaData
     * ParsedValue
@@ -103,25 +103,23 @@ Below is a list of missing ones, it may be incomplete. Please add to the list if
     * StyleableObjectProperty
     * StyleableProperty
     * StyleableStringProperty
-  * [javafx.scene.control.cell](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/cell/package-frame.html)
+  * [javafx.scene.control.cell](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/cell/package-summary.html)
     * CheckBoxTreeTableCell
     * ChoiceBoxTreeTableCell.
     * ComboBoxTreeTableCell
     * ProgressBarTreeTableCell
     * TextFieldTreeTableCell
     * TreeItemPropertyValueFactory
-  * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-frame.html)
+  * [javafx.scene.control](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/package-summary.html)
     * PopupControl.CSSBridge
-    * TreeSortMode
     * TreeTableColumn.CellDataFeatures
     * TreeTableColumn.CellEditEvent
     * TreeTableColumn
-    * TreeTablePosition
     * TreeTableView
     * TreeTableView.EditEvent
     * TreeTableView.ResizeFeatures
     * TreeTableView.TreeTableViewFocusModel
     * TreeTableView.TreeTableViewSelectionModel
-  * [javafx.scene.shape](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/shape/package-frame.html)
+  * [javafx.scene.shape](http://docs.oracle.com/javase/8/javafx/api/javafx/scene/shape/package-summary.html)
     * ObservableFaceArray
-  * javafx.beans.NamedArg annotation?
+  * [javafx.beans.NamedArg annotation](http://docs.oracle.com/javase/8/javafx/api/javafx/beans/NamedArg.html)?
