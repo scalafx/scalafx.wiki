@@ -1,11 +1,9 @@
 There are significant changes between JavaFX 2.2.+ and upcoming JavaFX 8. 
 This page is intended to summarize information about porting effort to Java 8; work on ScalaFX 8.
 
-Code ScalaFX 8 is being developed on branch [SFX-8](https://github.com/scalafx/scalafx/tree/SFX-8).
-
 ## Status
 
-As of 2014-09-01:
+As of 2014-11-08:
 
  * ScalaFX 8 is the main development branch (`master`).
  * ScalaFX 8.0.20-R6 releases that supports JavaFX 8.0_u20. 
@@ -16,6 +14,7 @@ As of 2014-09-01:
    Only two demos are known to fail: `scalafx.ColorfulCircles` and `scalafx.SimpleColorfulCircles` (Issue #69). 
    Please report if you fond some others. It is not clear yet if it is ScalaFX or JavaFX bug.
  * Snapshot builds are published on Sonatype.
+ * New branch SFX8u40 was created to implement features that will be in JavaFX 8u40. There is a separate wiki page for that: [ScalaFX 8u40](https://github.com/scalafx/scalafx/wiki/ScalaFX-8u40). 
 
 ## Requirements
 
