@@ -35,7 +35,7 @@ New branch `SFX8u4` was created of the `master` branch to support ScalaFX 8u40 d
 
 ##List of changes between JavaFX 8u25 and 8u40-b12
 
-Below is a list of differences between current (as of time of writing) JavaFX release 8u25 (the same as 8u20) and current pre-release version of JavaFX 8u40-b12. The list was generated using [japicmp](https://github.com/siom79/japicmp) tool. Note that some of the new features like Spinner, SpinnerValueFactory, and some updatets to Node and related new Accessibility enums are already implemented in `SFX8u40`. Please always check the recent ScalaFX source code.
+Below is a list of differences between current (as of time of writing) JavaFX release 8u25 (the same as 8u20) and current pre-release version of JavaFX 8u40-b12. The list was generated using [japicmp](https://github.com/siom79/japicmp) tool. Note that some of the new features like Spinner, SpinnerValueFactory, and some updates to Node and related new Accessibility enums are already implemented in `SFX8u40` and removed from the list. Please always check the recent ScalaFX source code for up to date status.
 
 
     java -jar japicmp-0.2.1.jar -n javafx-8.0_40-b12/jfxrt.jar -o javafx-8.0_25/jfxrt.jar -e "com.sun.*" -m
@@ -134,24 +134,7 @@ Below is a list of differences between current (as of time of writing) JavaFX re
             +++  NEW ANNOTATION: java.lang.Deprecated
         ***  MODIFIED METHOD: PUBLIC void impl_updatePeer()
             +++  NEW ANNOTATION: java.lang.Deprecated
-    +++  NEW ENUM: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SHOW_TEXT_RANGE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction EXPAND
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SET_TEXT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SHOW_MENU
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction BLOCK_INCREMENT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction DECREMENT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction INCREMENT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction BLOCK_DECREMENT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction COLLAPSE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SET_TEXT_SELECTION
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction FIRE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SHOW_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SET_VALUE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction REQUEST_FOCUS
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAction SET_SELECTED_ITEMS
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleAction valueOf(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleAction[] values()
+    ...
     +++  NEW ENUM: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAttribute
         +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAttribute ROW_INDEX
         +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleAttribute SUBMENU
@@ -216,57 +199,7 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) java.lang.Class getReturnType()
         +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleAttribute valueOf(java.lang.String)
         +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleAttribute[] values()
-    +++  NEW ENUM: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole DECREMENT_BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole IMAGE_VIEW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TREE_TABLE_CELL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TABLE_COLUMN
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole MENU_BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TEXT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TABLE_ROW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole COMBO_BOX
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole SLIDER
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole PARENT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TABLE_VIEW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole HYPERLINK
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole DATE_PICKER
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TEXT_AREA
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TAB_PANE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole MENU_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole NODE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole SCROLL_PANE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TABLE_CELL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TREE_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole SPINNER
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole INCREMENT_BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole MENU_BAR
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TOOLTIP
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole RADIO_MENU_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole CHECK_BOX
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole PROGRESS_INDICATOR
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole SPLIT_MENU_BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole LIST_VIEW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole PAGE_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TAB_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TREE_TABLE_VIEW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TOOL_BAR
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole PAGINATION
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TEXT_FIELD
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TREE_TABLE_ROW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TREE_VIEW
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole CHECK_MENU_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole PASSWORD_FIELD
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole SCROLL_BAR
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole LIST_ITEM
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole RADIO_BUTTON
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole THUMB
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TITLED_PANE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole MENU
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole CONTEXT_MENU
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole TOGGLE_BUTTON
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleRole valueOf(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.AccessibleRole[] values()
+    ...
     ***  MODIFIED CLASS: PUBLIC FINAL javafx.scene.canvas.GraphicsContext
         +++  NEW METHOD: PUBLIC(+) javafx.scene.text.FontSmoothingType getFontSmoothingType()
         +++  NEW METHOD: PUBLIC(+) double[] getLineDashes()
@@ -537,89 +470,7 @@ Below is a list of differences between current (as of time of writing) JavaFX re
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.Slider
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.Spinner
-        +++  NEW SUPERCLASS: javafx.scene.control.Control
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String STYLE_CLASS_ARROWS_ON_LEFT_VERTICAL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String STYLE_CLASS_SPLIT_ARROWS_VERTICAL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String STYLE_CLASS_ARROWS_ON_RIGHT_HORIZONTAL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String STYLE_CLASS_ARROWS_ON_LEFT_HORIZONTAL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String STYLE_CLASS_SPLIT_ARROWS_HORIZONTAL
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(int, int, int, int)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(javafx.scene.control.SpinnerValueFactory)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(int, int, int)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(double, double, double)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(javafx.collections.ObservableList)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner()
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Spinner(double, double, double, double)
-        +++  NEW METHOD: PUBLIC(+) void decrement()
-        +++  NEW METHOD: PUBLIC(+) void decrement(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.BooleanProperty editableProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyObjectProperty editorProperty()
-        +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.TextField getEditor()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.Object getValue()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.SpinnerValueFactory getValueFactory()
-        +++  NEW METHOD: PUBLIC(+) void increment(int)
-        +++  NEW METHOD: PUBLIC(+) void increment()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isEditable()
-        +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setEditable(boolean)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setValueFactory(javafx.scene.control.SpinnerValueFactory)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty valueFactoryProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyObjectProperty valueProperty()
-    +++  NEW CLASS: PUBLIC(+) ABSTRACT(+) javafx.scene.control.SpinnerValueFactory
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty converterProperty()
-        +++  NEW METHOD: PUBLIC(+) ABSTRACT(+) void decrement(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.util.StringConverter getConverter()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.Object getValue()
-        +++  NEW METHOD: PUBLIC(+) ABSTRACT(+) void increment(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isWrapAround()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setConverter(javafx.util.StringConverter)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setValue(java.lang.Object)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setWrapAround(boolean)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty valueProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.BooleanProperty wrapAroundProperty()
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.SpinnerValueFactory$DoubleSpinnerValueFactory
-        +++  NEW SUPERCLASS: javafx.scene.control.SpinnerValueFactory
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$DoubleSpinnerValueFactory(double, double)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$DoubleSpinnerValueFactory(double, double, double)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$DoubleSpinnerValueFactory(double, double, double, double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty amountToStepByProperty()
-        +++  NEW METHOD: PUBLIC(+) void decrement(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getAmountToStepBy()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getMax()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getMin()
-        +++  NEW METHOD: PUBLIC(+) void increment(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty maxProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty minProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAmountToStepBy(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMax(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMin(double)
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.SpinnerValueFactory$IntegerSpinnerValueFactory
-        +++  NEW SUPERCLASS: javafx.scene.control.SpinnerValueFactory
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$IntegerSpinnerValueFactory(int, int, int)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$IntegerSpinnerValueFactory(int, int)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$IntegerSpinnerValueFactory(int, int, int, int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.IntegerProperty amountToStepByProperty()
-        +++  NEW METHOD: PUBLIC(+) void decrement(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getAmountToStepBy()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getMax()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getMin()
-        +++  NEW METHOD: PUBLIC(+) void increment(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.IntegerProperty maxProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.IntegerProperty minProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAmountToStepBy(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMax(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMin(int)
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.SpinnerValueFactory$ListSpinnerValueFactory
-        +++  NEW SUPERCLASS: javafx.scene.control.SpinnerValueFactory
-        +++  NEW CONSTRUCTOR: PUBLIC(+) SpinnerValueFactory$ListSpinnerValueFactory(javafx.collections.ObservableList)
-        +++  NEW METHOD: PUBLIC(+) void decrement(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.collections.ObservableList getItems()
-        +++  NEW METHOD: PUBLIC(+) void increment(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty itemsProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setItems(javafx.collections.ObservableList)
+    ...
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.SplitMenuButton
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
@@ -736,15 +587,7 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         ***  MODIFIED METHOD: PUBLIC void impl_transformsChanged()
             +++  NEW ANNOTATION: java.lang.Deprecated
     ***! MODIFIED CLASS: PUBLIC ABSTRACT javafx.scene.Node
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty accessibleHelpProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty accessibleRoleDescriptionProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty accessibleRoleProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty accessibleTextProperty()
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getAccessibleHelp()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.AccessibleRole getAccessibleRole()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getAccessibleRoleDescription()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getAccessibleText()
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point3D localToScene(javafx.geometry.Point3D, boolean)
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point2D localToScene(double, double, boolean)
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point3D localToScene(double, double, double, boolean)
@@ -755,10 +598,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Bounds sceneToLocal(javafx.geometry.Bounds, boolean)
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point2D sceneToLocal(javafx.geometry.Point2D, boolean)
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point2D sceneToLocal(double, double, boolean)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAccessibleHelp(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAccessibleRole(javafx.scene.AccessibleRole)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAccessibleRoleDescription(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAccessibleText(java.lang.String)
     ***! MODIFIED CLASS: PUBLIC ABSTRACT javafx.scene.Parent
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.Scene
