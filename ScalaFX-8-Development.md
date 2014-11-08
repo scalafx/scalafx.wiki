@@ -5,21 +5,23 @@ Code ScalaFX 8 is being developed on branch [SFX-8](https://github.com/scalafx/s
 
 ## Status
 
-As of 2014-06-07:
+As of 2014-09-01:
 
+ * ScalaFX 8 is the main development branch (`master`).
+ * ScalaFX 8.0.20-R6 releases that supports JavaFX 8.0_u20. 
+ * [ScalaFX 8 releases are in Maven Central](http://search.maven.org/#search|ga|1|scalafx) look for v.8.+. 
+ * Most classes new to JavaFX 8 are wrapped, only a few are missing (help really needed with missing ones). See list of missing wrappers below, please edit if you see something incorrect on that list (or submit PR with change for the WIKI). 
  * All tests are passing.
  * Most of the demos work (e.g. `scalafx.HelloScalaFX`). 
    Only two demos are known to fail: `scalafx.ColorfulCircles` and `scalafx.SimpleColorfulCircles` (Issue #69). 
    Please report if you fond some others. It is not clear yet if it is ScalaFX or JavaFX bug.
- * Implemented wrappers for the new 3D functionality + demos (see below) 
- * [ScalaFX 8 releases are in Maven Central](http://search.maven.org/#search|ga|1|scalafx) look for v.8.+. 
  * Snapshot builds are published on Sonatype.
 
 ## Requirements
 
  * *Build system*: SBT 0.13.5
  * *Scala*: 2.10.4 or 2.11.1
- * *Java*: 1.8.0
+ * *Java*: 1.8.0_u20
 
 SBT is used to build ScalaFX8. 
 To properly work with latest builds of Java 8, Scala 2.10.2 is required. 
@@ -27,7 +29,7 @@ That in turn requires SBT v.0.13 (SBT 0.12.+ uses internally Scala 2.9.+ and has
 
 ## Priorities
 
-1. Keep in sync, where possible, with the `default` ScalaFX 1.0 branch. Features common to 1.0 and 8.0 are done on 1.0 to avoid back-porting. 
+1. Keep in sync, where possible, with the ScalaFX 2.2 branch (`SFX2`) supporting JavaFX 2.2 (Java 7). Features common to 2.2 and 8.0 should be done om `SFX2` branch and merged into `master`. Commits to `master` branch should be related only to support of JavaFX 8.
 1. Correct existing wrappers to accommodate changes in JavaFX 8
 1. Add wrappers for the new JavaFX 8 functionality
 
@@ -48,8 +50,6 @@ shows how to retrieve 3D location of a click on a 3D scene.
 In the demo a gold marker is placed when user click on a 3D object in the scene.
 
 [![PickingDemo Video](http://img.youtube.com/vi/0WF07SRn1M8/0.jpg)](http://www.youtube.com/watch?v=0WF07SRn1M8)
-
-
 
 [TriangleMeshDemo](https://github.com/scalafx/scalafx/blob/SFX-8/scalafx-demos/src/main/scala/scalafx/graphics3d/TriangleMeshDemo.scala)  
 demonstrates use of TriangleMesh and creation of custom shapes.
