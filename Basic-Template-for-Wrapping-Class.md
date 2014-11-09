@@ -46,7 +46,7 @@ In the file `FxClass.scala`
        * @param fc ScalaFX FxClass
        * @return JavaFX FxClass
        */
-      implicit def sfxFXClass2jfx(fc: FxClass): jfxps.FxClass = fc.delegate
+      implicit def sfxFXClass2jfx(fc: FxClass): jfxps.FxClass = if (v != null) fc.delegate else null
 
     }
 
@@ -83,7 +83,7 @@ In `*Includes` trait in `scalafx.package.subpackage` package.
      * @param fc JavaFX FxClass
      * @return ScalaFX FxClass
      */
-    implicit def jfxFxClass2sfx(fc: jfxps.FxClass): FxClass = new FxClass(fc)
+    implicit def jfxFxClass2sfx(fc: jfxps.FxClass): FxClass = if (fc != null) new FxClass(fc) else null
 
 
 ### Wrapping a JavaFX `enum`:
@@ -165,4 +165,3 @@ In `*Includes` trait in `scalafx.package.subpackage` package.
      * @return ScalaFX FxEnum
      */
     implicit def jfxFxClass2sfx(e: jfxps.FxEnum): FxEnum = FxEnum.jfxEnum2sfx(e)
-
