@@ -41,7 +41,7 @@ In the file `FxClass.scala`
     object FxClass {
 
       /**
-       * Converts a ScalaFX FxClass to its JavaFX couterpart.
+       * Converts a ScalaFX FxClass to its JavaFX counterpart.
        *
        * @param fc ScalaFX FxClass
        * @return JavaFX FxClass
@@ -54,7 +54,7 @@ In the file `FxClass.scala`
      * Wraps a $JFX $URL0 $FC]].
      *
      * @constructor Creates a new $FC from a $JFX one.
-     * @param delegate A $JFX $FC to be wrapped. Its defaul value is a new $JFX $FC.
+     * @param delegate A $JFX $FC to be wrapped. Its default value is a new $JFX $FC.
      *
      * @define FC FxClass
      * @define URL0 [[http://docs.oracle.com/javase/8/javafx/package/subpackage/FxClass.html
