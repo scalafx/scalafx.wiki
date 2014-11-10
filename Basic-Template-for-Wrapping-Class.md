@@ -81,7 +81,7 @@ class FxClass(override val delegate: jfxps.FxClass = new jfxps.FxClass) with SFX
    *
    * @see $URL0#valueTwoProperty $ORIGINALDOC
    */
-  def valueTwo: ObjectProperty[jfx.JFXClass2] = delegate.valueTwoProperty()
+  def valueTwo: ObjectProperty[jfx.JFXClass2] = delegate.valueTwoProperty
   def valueTwo_=(value: SFXClass2): Unit = {
     // Use helper method to set value of an `ObjectProperty`, it gracefully deals with `value` that could be `null`
     ObjectProperty.fillProperty[jfx.JFXClass2](this.valueTwo, value)
