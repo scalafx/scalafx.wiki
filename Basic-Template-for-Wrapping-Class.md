@@ -51,7 +51,6 @@ object FxClass {
    * @return JavaFX FxClass
    */
   implicit def sfxFXClass2jfx(fc: FxClass): jfxps.FxClass = if (v != null) fc.delegate else null
-
 }
 
 /**
@@ -84,7 +83,7 @@ class FxClass(override val delegate: jfxps.FxClass = new jfxps.FxClass) with SFX
    */
   def valueTwo: ObjectProperty[jfx.JFXClass2] = delegate.valueTwoProperty()
   def valueTwo_=(value: SFXClass2): Unit = {
-    // Use method to set value of an `ObjectProperty`, it gracefully deals with `value` that could be `null`
+    // Use helper method to set value of an `ObjectProperty`, it gracefully deals with `value` that could be `null`
     ObjectProperty.fillProperty[jfx.JFXClass2](this.valueTwo, value)
   }
 }
@@ -162,7 +161,6 @@ object FxEnum extends SFXEnumDelegateCompanion[jfxps.FxEnum, FxEnum] {
   val EnumValue2 = new FxEnum(jfxps.FxEnum.ENUM_VALUE_2)
 
   protected override def unsortedValues: Array[FxEnum] = Array(EnumValue1, EnumValue2)
-
 }
 
 /**
