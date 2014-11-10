@@ -37,6 +37,7 @@ import javafx.package.{subpackage => jfxps}
 import scalafx.Includes._
 import scalafx.beans.property.ObjectProperty
 import scalafx.delegate.SFXDelegate
+import scala.language.implicitConversions
 // Other necessary packages
 
 /**
@@ -135,6 +136,7 @@ package scalafx.package.subpackage
 
 import javafx.package.{subpackage => jfxps}
 import scalafx.delegate.{ SFXEnumDelegateCompanion, SFXEnumDelegate }
+import scala.language.implicitConversions
 
 /**
  * Wrapper for [[scalafx.package.subpackage.FxEnum]]
