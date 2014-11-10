@@ -3,6 +3,7 @@ Imagine that we want wrap the class `javafx.package.subpackage.FxClass`.
 
 In the file `FxClass.scala`
 
+```scala
     /*
      * Copyright (c) 2011-2014, ScalaFX Project
      * All rights reserved.
@@ -32,6 +33,9 @@ In the file `FxClass.scala`
     package scalafx.package.subpackage
 
     import javafx.package.{subpackage => jfxps}
+
+    import scalafx.Includes._
+    import scalafx.beans.property.ObjectProperty
     import scalafx.delegate.SFXDelegate
     // Other necessary packages
 
@@ -69,14 +73,26 @@ In the file `FxClass.scala`
        * @see $URL0#valueOneProperty $ORIGINALDOC
        */
       def valueOne: ScalaFXWrapper = delegate.valueOneProperty
-      def valueOne_(v: JavaFXOrignalClass) {
+      def valueOne_(v: SFXClass1) {
         valueOne() = v
       } 
 
+      /**
+       * Copy of first sentence in original property/method javadoc
+       * 
+       * @see $URL0#valueTwoProperty $ORIGINALDOC
+       */
+      def valueTwo: ObjectProperty[jfx.JFXClass2] = delegate.valueTwoProperty()
+      def valueTwo_=(value: SFXClass2): Unit = {
+        // Use method to set value of an `ObjectProperty`, it gracefully deals with `value` that could be `null`
+        ObjectProperty.fillProperty[jfx.JFXClass2](this.valueTwo, value)
+      }
     }
+```
 
 In `*Includes` trait in `scalafx.package.subpackage` package.
 
+```scala
     /**
      * Converts a JavaFX `[[http://docs.oracle.com/javase/8/javafx/package/subpackage/FxClass.html]]`.
      *
@@ -84,11 +100,12 @@ In `*Includes` trait in `scalafx.package.subpackage` package.
      * @return ScalaFX FxClass
      */
     implicit def jfxFxClass2sfx(fc: jfxps.FxClass): FxClass = if (fc != null) new FxClass(fc) else null
-
+```
 
 ### Wrapping a JavaFX `enum`:
 Imagine that we want wrap the enum `javafx.package.subpackage.FxEnum`. 
 
+```scala
     /*
      * Copyright (c) 2011-2014, ScalaFX Project
      * All rights reserved.
@@ -155,9 +172,11 @@ Imagine that we want wrap the enum `javafx.package.subpackage.FxEnum`.
      * @param delegate JavaFX FxEnum
      */
     sealed case class FxEnum(override val delegate: jfxps.FxEnum) extends SFXEnumDelegate[jfxsc.FxEnum]
+```
 
 In `*Includes` trait in `scalafx.package.subpackage` package.
 
+```scala
     /**
      * Converts a JavaFX `[[http://docs.oracle.com/javase/8/javafx/package/subpackage/FxEnum.html]]`.
      *
@@ -165,3 +184,4 @@ In `*Includes` trait in `scalafx.package.subpackage` package.
      * @return ScalaFX FxEnum
      */
     implicit def jfxFxClass2sfx(e: jfxps.FxEnum): FxEnum = FxEnum.jfxEnum2sfx(e)
+```
