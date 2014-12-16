@@ -33,18 +33,15 @@ New branch `SFX8u4` was created of the `master` branch to support ScalaFX 8u40 d
   * Work on features only available in JavaFX 8u40 is committed to `SFX8u40`.
   * Once JavaFX 8 is released, branch `SFX8u40` will be merged into `master` and deleted.
 
-##List of changes between JavaFX 8u25 and 8u40-b12
+##List of changes between JavaFX 8u25 and 8u40-b18
 
 Below is a list of differences between current (as of time of writing) JavaFX release 8u25 (the same as 8u20) and current pre-release version of JavaFX 8u40-b12. The list was generated using [japicmp](https://github.com/siom79/japicmp) tool. Note that some of the new features like Spinner, SpinnerValueFactory, and some updates to Node and related new Accessibility enums are already implemented in `SFX8u40` and removed from the list. Please always check the recent ScalaFX source code for up to date status.
 
 
-    java -jar japicmp-0.2.1.jar -n javafx-8.0_40-b12/jfxrt.jar -o javafx-8.0_25/jfxrt.jar -e "com.sun.*" -m
+    java -jar japicmp-0.2.1.jar -n javafx-8.0_40-b18/jfxrt.jar -o javafx-8.0_25/jfxrt.jar -e "com.sun.*" -m
 
     Comparing javafx-8.0_25\jfxrt.jar with javafx-8.0_40-b12\jfxrt.jar:
 
-    ***  MODIFIED CLASS: PUBLIC FINAL javafx.application.Platform
-        +++  NEW METHOD: PUBLIC(+) javafx.beans.property.ReadOnlyBooleanProperty accessibilityActiveProperty()
-        +++  NEW METHOD: PUBLIC(+) boolean isAccessibilityActive()
     +++  NEW CLASS: PUBLIC(+) javafx.css.StyleablePropertyFactory
         +++  NEW CONSTRUCTOR: PUBLIC(+) StyleablePropertyFactory(java.util.List)
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.css.CssMetaData createBooleanCssMetaData(java.lang.String, java.util.function.Function, boolean, boolean)
@@ -207,16 +204,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) void setFontSmoothingType(javafx.scene.text.FontSmoothingType)
         +++  NEW METHOD: PUBLIC(+) void setLineDashes(double[])
         +++  NEW METHOD: PUBLIC(+) void setLineDashOffset(double)
-    ***! MODIFIED CLASS: PUBLIC javafx.scene.chart.LineChart
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty axisSortingPolicyProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.chart.LineChart$SortingPolicy getAxisSortingPolicy()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAxisSortingPolicy(javafx.scene.chart.LineChart$SortingPolicy)
-    +++  NEW ENUM: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.chart.LineChart$SortingPolicy
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.chart.LineChart$SortingPolicy NONE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.chart.LineChart$SortingPolicy X_AXIS
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.chart.LineChart$SortingPolicy Y_AXIS
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.chart.LineChart$SortingPolicy valueOf(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.chart.LineChart$SortingPolicy[] values()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.Accordion
         +++  NEW CONSTRUCTOR: PUBLIC(+) Accordion(javafx.scene.control.TitledPane[])
     +++  NEW CLASS: PUBLIC(+) javafx.scene.control.Alert
@@ -235,63 +222,8 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.Alert$AlertType WARNING
         +++  NEW METHOD: PUBLIC(+) javafx.scene.control.Alert$AlertType valueOf(java.lang.String)
         +++  NEW METHOD: PUBLIC(+) javafx.scene.control.Alert$AlertType[] values()
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.ButtonBar
-        +++  NEW SUPERCLASS: javafx.scene.control.Control
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String BUTTON_ORDER_MAC_OS
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String BUTTON_ORDER_LINUX
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String BUTTON_ORDER_NONE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String BUTTON_ORDER_WINDOWS
-        +++  NEW CONSTRUCTOR: PUBLIC(+) ButtonBar()
-        +++  NEW CONSTRUCTOR: PUBLIC(+) ButtonBar(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty buttonMinWidthProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty buttonOrderProperty()
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.ButtonBar$ButtonData getButtonData(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getButtonMinWidth()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getButtonOrder()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.collections.ObservableList getButtons()
-        +++  NEW METHOD: PUBLIC(+) boolean isButtonUniformSize(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) void setButtonData(javafx.scene.Node, javafx.scene.control.ButtonBar$ButtonData)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setButtonMinWidth(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setButtonOrder(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) void setButtonUniformSize(javafx.scene.Node, boolean)
-    +++  NEW ENUM: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData HELP
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData NO
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData LEFT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData YES
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData CANCEL_CLOSE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData OK_DONE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData NEXT_FORWARD
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData BACK_PREVIOUS
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData FINISH
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData OTHER
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData SMALL_GAP
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData BIG_GAP
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData APPLY
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData RIGHT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData HELP_2
-        +++  NEW METHOD: PUBLIC(+) java.lang.String getTypeCode()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isCancelButton()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isDefaultButton()
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.ButtonBar$ButtonData valueOf(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.ButtonBar$ButtonData[] values()
     ***! MODIFIED CLASS: PUBLIC ABSTRACT javafx.scene.control.ButtonBase
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
-    +++  NEW CLASS: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType NO
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType YES
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType APPLY
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType CANCEL
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType NEXT
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType CLOSE
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType OK
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType PREVIOUS
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonType FINISH
-        +++  NEW CONSTRUCTOR: PUBLIC(+) ButtonType(java.lang.String, javafx.scene.control.ButtonBar$ButtonData)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) ButtonType(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.ButtonBar$ButtonData getButtonData()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getText()
-        +++  NEW METHOD: PUBLIC(+) java.lang.String toString()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.CheckBox
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.ChoiceBox
@@ -317,116 +249,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.DatePicker
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.Dialog
-        +++  NEW INTERFACE: javafx.event.EventTarget
-        +++  NEW CONSTRUCTOR: PUBLIC(+) Dialog()
-        +++  NEW METHOD: PUBLIC(+) javafx.event.EventDispatchChain buildEventDispatchChain(javafx.event.EventDispatchChain)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void close()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty contentTextProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty dialogPaneProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getContentText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.DialogPane getDialogPane()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node getGraphic()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getHeaderText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getHeight()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.stage.Modality getModality()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventHandler getOnCloseRequest()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventHandler getOnHidden()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventHandler getOnHiding()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventHandler getOnShowing()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventHandler getOnShown()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.stage.Window getOwner()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.Object getResult()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.util.Callback getResultConverter()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getTitle()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getWidth()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getX()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getY()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty graphicProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty headerTextProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyDoubleProperty heightProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void hide()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void initModality(javafx.stage.Modality)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void initOwner(javafx.stage.Window)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void initStyle(javafx.stage.StageStyle)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isResizable()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isShowing()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty onCloseRequestProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty onHiddenProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty onHidingProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty onShowingProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty onShownProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.BooleanProperty resizableProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty resultConverterProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty resultProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setContentText(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setDialogPane(javafx.scene.control.DialogPane)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setGraphic(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setHeaderText(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setHeight(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setOnCloseRequest(javafx.event.EventHandler)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setOnHidden(javafx.event.EventHandler)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setOnHiding(javafx.event.EventHandler)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setOnShowing(javafx.event.EventHandler)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setOnShown(javafx.event.EventHandler)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setResizable(boolean)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setResult(java.lang.Object)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setResultConverter(javafx.util.Callback)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setTitle(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setWidth(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setX(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setY(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void show()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.util.Optional showAndWait()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyBooleanProperty showingProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty titleProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyDoubleProperty widthProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyDoubleProperty xProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyDoubleProperty yProperty()
-    +++! NEW CLASS: PUBLIC(+) javafx.scene.control.DialogEvent
-        +++  NEW SUPERCLASS: javafx.event.Event
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType DIALOG_SHOWING
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType DIALOG_HIDDEN
-        +++! NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType ANY
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType DIALOG_CLOSE_REQUEST
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType DIALOG_SHOWN
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.event.EventType DIALOG_HIDING
-        +++  NEW CONSTRUCTOR: PUBLIC(+) DialogEvent(javafx.scene.control.Dialog, javafx.event.EventType)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.DialogEvent copyFor(java.lang.Object, javafx.event.EventTarget)
-        +++  NEW METHOD: PUBLIC(+) javafx.event.Event copyFor(java.lang.Object, javafx.event.EventTarget)
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.DialogEvent copyFor(java.lang.Object, javafx.event.EventTarget, javafx.event.EventType)
-        +++  NEW METHOD: PUBLIC(+) javafx.event.EventType getEventType()
-        +++  NEW METHOD: PUBLIC(+) java.lang.String toString()
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.DialogPane
-        +++  NEW SUPERCLASS: javafx.scene.layout.Pane
-        +++  NEW CONSTRUCTOR: PUBLIC(+) DialogPane()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty contentProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty contentTextProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty expandableContentProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.BooleanProperty expandedProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.collections.ObservableList getButtonTypes()
-        +++  NEW METHOD: PUBLIC(+) java.util.List getClassCssMetaData()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node getContent()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getContentText()
-        +++  NEW METHOD: PUBLIC(+) java.util.List getCssMetaData()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node getExpandableContent()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node getGraphic()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node getHeader()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getHeaderText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty graphicProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty headerProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.StringProperty headerTextProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isExpanded()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.Node lookupButton(javafx.scene.control.ButtonType)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setContent(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setContentText(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setExpandableContent(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setExpanded(boolean)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setGraphic(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setHeader(javafx.scene.Node)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setHeaderText(java.lang.String)
-        +++  NEW ANNOTATION: javafx.beans.DefaultProperty
-            +++  NEW ELEMENT: value=buttonTypes (+)
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.Hyperlink
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.ListCell
@@ -460,13 +282,7 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.ScrollPane
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getMinViewportHeight()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) double getMinViewportWidth()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty minViewportHeightProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.DoubleProperty minViewportWidthProperty()
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMinViewportHeight(double)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setMinViewportWidth(double)
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.Slider
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
@@ -487,62 +303,14 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.TableView
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-    ***! MODIFIED CLASS: PUBLIC STATIC javafx.scene.control.TableView$TableViewFocusModel
-        +++  NEW METHOD: PUBLIC(+) void focusNext()
-        +++  NEW METHOD: PUBLIC(+) void focusPrevious()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.TabPane
         +++  NEW CONSTRUCTOR: PUBLIC(+) TabPane(javafx.scene.control.Tab[])
         +++  NEW METHOD: PUBLIC(+) javafx.scene.Node lookup(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) java.util.Set lookupAll(java.lang.String)
-    +++  NEW CLASS: PUBLIC(+) javafx.scene.control.TextFormatter
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.util.StringConverter IDENTITY_STRING_CONVERTER
-        +++  NEW CONSTRUCTOR: PUBLIC(+) TextFormatter(javafx.util.StringConverter, java.lang.Object)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) TextFormatter(javafx.util.StringConverter)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) TextFormatter(java.util.function.UnaryOperator)
-        +++  NEW CONSTRUCTOR: PUBLIC(+) TextFormatter(javafx.util.StringConverter, java.lang.Object, java.util.function.UnaryOperator)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.util.function.UnaryOperator getFilter()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.Object getValue()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.util.StringConverter getValueConverter()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setValue(java.lang.Object)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty valueProperty()
-    +++  NEW CLASS: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.TextFormatter$Change
-        +++  NEW METHOD: PUBLIC(+) javafx.scene.control.TextFormatter$Change clone()
-        +++  NEW METHOD: PUBLIC(+) java.lang.Object clone()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getAnchor()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getCaretPosition()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.Control getControl()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getControlAnchor()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getControlCaretPosition()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getControlNewText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getControlText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getRangeEnd()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) int getRangeStart()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.IndexRange getSelection()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) java.lang.String getText()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isAdded()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isContentChange()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isDeleted()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isReplaced()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void selectRange(int, int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setAnchor(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setCaretPosition(int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setRange(int, int)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setText(java.lang.String)
-        +++  NEW METHOD: PUBLIC(+) java.lang.String toString()
     ***! MODIFIED CLASS: PUBLIC ABSTRACT javafx.scene.control.TextInputControl
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void cancelEdit()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void commitValue()
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.control.TextFormatter getTextFormatter()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isRedoable()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) boolean isUndoable()
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void redo()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyBooleanProperty redoableProperty()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setTextFormatter(javafx.scene.control.TextFormatter)
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty textFormatterProperty()
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void undo()
-        +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ReadOnlyBooleanProperty undoableProperty()
     +++  NEW CLASS: PUBLIC(+) javafx.scene.control.TextInputDialog
         +++  NEW SUPERCLASS: javafx.scene.control.Dialog
         +++  NEW CONSTRUCTOR: PUBLIC(+) TextInputDialog(java.lang.String)
@@ -573,9 +341,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.TreeTableView
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
-    ***! MODIFIED CLASS: PUBLIC STATIC javafx.scene.control.TreeTableView$TreeTableViewFocusModel
-        +++  NEW METHOD: PUBLIC(+) void focusNext()
-        +++  NEW METHOD: PUBLIC(+) void focusPrevious()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.control.TreeView
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***  MODIFIED CLASS: PUBLIC javafx.scene.input.PickResult
@@ -583,9 +348,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.geometry.Point3D getIntersectedNormal()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.layout.Region
         +++  NEW METHOD: PUBLIC(+) java.lang.String getUserAgentStylesheet()
-    ***! MODIFIED CLASS: PUBLIC javafx.scene.media.MediaView
-        ***  MODIFIED METHOD: PUBLIC void impl_transformsChanged()
-            +++  NEW ANNOTATION: java.lang.Deprecated
     ***! MODIFIED CLASS: PUBLIC ABSTRACT javafx.scene.Node
         +++  NEW METHOD: PUBLIC(+) void executeAccessibleAction(javafx.scene.AccessibleAction, java.lang.Object[])
         +++  NEW METHOD: PUBLIC(+) javafx.geometry.Point3D localToScene(javafx.geometry.Point3D, boolean)
@@ -603,7 +365,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
     ***! MODIFIED CLASS: PUBLIC javafx.scene.Scene
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.collections.ObservableMap getProperties()
         +++  NEW METHOD: PUBLIC(+) java.lang.Object getUserData()
-        +++  NEW METHOD: PUBLIC(+) boolean hasProperties()
         +++  NEW METHOD: PUBLIC(+) void setUserData(java.lang.Object)
     ***! MODIFIED CLASS: PUBLIC javafx.scene.shape.TriangleMesh
         +++  NEW CONSTRUCTOR: PUBLIC(+) TriangleMesh(javafx.scene.shape.VertexFormat)
@@ -612,14 +373,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.shape.VertexFormat getVertexFormat()
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) void setVertexFormat(javafx.scene.shape.VertexFormat)
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.beans.property.ObjectProperty vertexFormatProperty()
-    ***! MODIFIED CLASS: PUBLIC (<- PACKAGE_PROTECTED) FINAL (<- NON_FINAL) javafx.scene.shape.VertexFormat
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.shape.VertexFormat POINT_NORMAL_TEXCOORD
-        +++  NEW FIELD: PUBLIC(+) STATIC(+) FINAL(+) javafx.scene.shape.VertexFormat POINT_TEXCOORD
-        +++  NEW METHOD: PUBLIC(+) int getNormalIndexOffset()
-        +++  NEW METHOD: PUBLIC(+) int getPointIndexOffset()
-        +++  NEW METHOD: PUBLIC(+) int getTexCoordIndexOffset()
-        +++  NEW METHOD: PUBLIC(+) int getVertexIndexSize()
-        +++  NEW METHOD: PUBLIC(+) java.lang.String toString()
     ***! MODIFIED CLASS: PUBLIC javafx.scene.text.Text
         +++  NEW METHOD: PUBLIC(+) java.lang.Object queryAccessibleAttribute(javafx.scene.AccessibleAttribute, java.lang.Object[])
     ***! MODIFIED CLASS: PUBLIC javafx.scene.text.TextFlow
@@ -627,7 +380,6 @@ Below is a list of differences between current (as of time of writing) JavaFX re
     ***  MODIFIED CLASS: PUBLIC javafx.stage.Window
         +++  NEW METHOD: PUBLIC(+) STATIC(+) FINAL(+) javafx.collections.ObservableMap getProperties()
         +++  NEW METHOD: PUBLIC(+) java.lang.Object getUserData()
-        +++  NEW METHOD: PUBLIC(+) boolean hasProperties()
         +++  NEW METHOD: PUBLIC(+) void setUserData(java.lang.Object)
     ***! MODIFIED CLASS: PUBLIC javafx.util.converter.DateStringConverter
         +++  NEW CONSTRUCTOR: PUBLIC(+) DateStringConverter(int)
