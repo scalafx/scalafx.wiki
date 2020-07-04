@@ -6,7 +6,7 @@ Branch [SFX8u40](https://github.com/scalafx/scalafx/tree/SFX8u40) was created of
 
     "org.scalafx" %% "scalafx" % "8.0.40-SNAPSHOT"
 
-##How to Help
+## How to Help
 
 There is significant work needed to add support to all feature introduced in 8u40. Help is really needed to make it happen. It can be done at three levels:
 
@@ -24,7 +24,7 @@ Things to keep in mind for 2 and 3:
   * If you think that there are better ways of doing things, please first discuss them and get alignment from others on the [scalafx-dev](http://groups.google.com/group/scalafx-dev) group. Improvement to the way we do things are always needed.
 
 
-##Branching Policy
+## Branching Policy
 
 New branch `SFX8u4` was created of the `master` branch to support ScalaFX 8u40 development. The branch will be merged into `master` once JavaFX 8u40 is released. Branching and merging will be similar to used so far:
 
@@ -33,7 +33,7 @@ New branch `SFX8u4` was created of the `master` branch to support ScalaFX 8u40 d
   * Work on features only available in JavaFX 8u40 is committed to `SFX8u40`.
   * Once JavaFX 8 is released, branch `SFX8u40` will be merged into `master` and deleted.
 
-##List of changes between JavaFX 8u25 and 8u40-b18
+## List of changes between JavaFX 8u25 and 8u40-b18
 
 Below is a list of differences between current (as of time of writing) JavaFX release 8u25 (the same as 8u20) and current pre-release version of JavaFX 8u40-b12. The list was generated using [japicmp](https://github.com/siom79/japicmp) tool. Note that some of the new features like Spinner, SpinnerValueFactory, and some updates to Node and related new Accessibility enums are already implemented in `SFX8u40` and removed from the list. Please always check the recent ScalaFX source code for up to date status.
 
