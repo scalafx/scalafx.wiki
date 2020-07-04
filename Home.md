@@ -4,8 +4,8 @@ For additional information about using ScalaFX look at [ScalaFX home page](http:
 
 ## For ScalaFX Users
 Pages with information how to use ScalaFX.
-* [ScalaFX Demo Gallery](ScalaFX-Demo-Gallery.md)
+* [ScalaFX Demo Gallery](ScalaFX-Demo-Gallery)
 
 ## For ScalaFX developers
 Pages focused on development of ScalaFX itself.
-* [Wrapping JavaFX Classes](Basic-Template-for-Wrapping-Class.md)
+* [Wrapping JavaFX Classes](Basic-Template-for-Wrapping-Class)
